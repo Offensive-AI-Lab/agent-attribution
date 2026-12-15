@@ -81,14 +81,7 @@ git lfs pull --exclude="web_agents/datasets/semantic_canaries/corpus/*"
 ```
 
 ## Common Crawl data
-
-**Exact evaluation corpus.** Download `chunk_000000.jsonl.gz` through
-`chunk_000019.jsonl.gz` from the artifact's Zenodo deposit and place them in
-`web_agents/datasets/semantic_canaries/corpus/`. Keep the files compressed.
-The Zenodo record link is pending. For Tables 3 and 11, follow the
-[GPU scoring and analysis commands](web_agents/task_completion/README.md#reproduction).
-
-**Upstream crawl.** The source is
+As part of our evaluations, we use data from the Common Crawl data set. To access this data, the source is
 [Common Crawl CC-MAIN-2024-10](https://commoncrawl.org/blog/february-march-2024-crawl-archive-now-available).
 Download its [WARC file index](https://data.commoncrawl.org/crawl-data/CC-MAIN-2024-10/warc.paths.gz)
 from the public Common Crawl server:
